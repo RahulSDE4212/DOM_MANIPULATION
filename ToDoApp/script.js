@@ -51,7 +51,6 @@ function createTodoComponent(todo, index){
 
         editBtn.onclick = () => {
             const newValue = input.value.trim();
-            newValue = newValue.length > 10 ? newValue.slice(0, 10) + "..." : newValue;
 
             if(newValue === "") return;
 
