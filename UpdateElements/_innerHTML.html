@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>Todo List</h1>
+   <div>
+    <input type="text" id="todo" name="todoinput"/>
+    <button onclick="addToDo()">AddTodo</button>
+   </div>
+</body>
+
+<script>
+    let ctr = 1;
+
+    function addToDo() {
+        const inEle = document.querySelector("input");
+        const value = inEle.value;
+
+        const id = ctr;
+
+        // Parent div
+        const todoContainer = document.createElement("div");
+        todoContainer.id = `todo-${id}`;
+        todoContainer.style.width = "100px";
+        todoContainer.style.marginTop = "12px";
+        todoContainer.style.display = "flex";
+        todoContainer.style.justifyContent = "space-between"
+
+        // Todo text
+        const div = document.createElement("div");
+        div.textContent = value;
+
+        // Delete button
+        const button = document.createElement("button");
+        button.textContent = "Delete";
+
+        button.onclick = function () {
+            deleteTodo(id);
+        };
+
+        // Put both inside parent
+        todoContainer.appendChild(div);
+        todoContainer.appendChild(button);
+
+        // Add parent to page
+        inEle.parentElement.appendChild(todoContainer);
+
+        ctr++;
+    }
+
+    function deleteTodo(id) {
+        const todo = document.querySelector(`#todo-${id}`);
+        todo.remove();
+    }
+</script>
+
+</html>

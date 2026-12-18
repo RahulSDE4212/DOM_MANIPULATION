@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom manipulation</title>
+</head>
+<body>
+    <h1>This is my name</h1>
+    <h2>I am 16 years old</h2>
+    <input type="text" placeholder="Enter your name">Name:
+</body>
+<script>
+    // This is how you fetch the node of dom
+    // querySelector -> select the first element of dom
+    // querySelectorAll -> select all the elements of dom
+    // getElementById   -> fetches the element of corresponding id
+    // getElementByClassName -> fetches the element of corresponding class
+    const h1Ele = document.querySelector("h1");
+    // This is how you print the inner content of any node 
+    console.log(h1Ele.innerHTML);
+
+    // This is how you fetch the value of an input field
+    const inEle = document.querySelector("input");
+    console.log(inEle.value);
+</script>
+</html>
