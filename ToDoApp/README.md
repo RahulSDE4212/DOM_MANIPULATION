@@ -8,7 +8,7 @@ A simple and interactive To-Do application built using HTML, CSS, and JavaScript
 
 ## 📸 Website Preview
 
-![Todo App Homepage](images/homepage.png)
+![Todo App Homepage](images/image.png)
 
 ## 🛠️ Technologies Used
 
